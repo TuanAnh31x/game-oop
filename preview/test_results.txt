@@ -1,0 +1,12 @@
+Map 1 OK: 24 hotspots, 40x30 tiles
+Map 2 OK: 12 hotspots, 48x16 tiles
+Map 3 OK: 13 hotspots, 48x16 tiles
+PHYSICS OK: wall, four lockers, desk, active/off electric HP and cooldown
+V3.4 OK: both open classroom passages and four solid entrance piers
+V3.5 OK: 3 vertical aisles, cross aisle, low desk sight, walls, eight desks and four locker arrows
+V3.3 OK: light range, direction, wall occlusion, chase and hiding, transparent guard sprite
+V3.2 OK: matching human sprites, boards and wall bases, swept collision, laser -50 HP, no per-frame damage, second contact lethal, rotated beam damage
+V3.6.2 OK: shelves, free aisles, individual desk/chair, two Parabol piers, gate opening, partition, two vortex footprints
+PLAYTHROUGH OK: D3-D5 -> C9 -> TQB -> Titan -> Parabol (A+)
+MAP MENU OK: scaled click, keyboard, fresh state, prerequisites, test isolation, normal start
+All tests passed. Gameplay PNG previews saved.
